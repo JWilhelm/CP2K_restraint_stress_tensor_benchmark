@@ -1,0 +1,72 @@
+regtest tests/Fist/regtest-10 c60_pl_pl_angl1_restr  # COLLECTIVE
+regtest tests/Fist/regtest-10 c60_pl_pl_angl2_restr  # COLLECTIVE
+regtest tests/Fist/regtest-12 H2O-fixd-rest-2  # FIXED_ATOMS
+regtest tests/Fist/regtest-12 H2O-fixd-rest  # FIXED_ATOMS
+regtest tests/Fist/regtest-12 H2O-restraint_1  # COLLECTIVE
+regtest tests/Fist/regtest-12 H2O-restraint_1_ext  # COLLECTIVE
+regtest tests/Fist/regtest-12 H2O-restraint_2  # COLLECTIVE
+regtest tests/Fist/regtest-12 nh3_r4x6_ext  # G4X6
+regtest tests/Fist/regtest-12 voronoiipz  # COLLECTIVE
+regtest tests/Fist/regtest-12 water_3_dist_2_restr  # COLLECTIVE
+regtest tests/Fist/regtest-12 water_3_rg3x3_ext  # G3X3
+regtest tests/Fist/regtest-2 H2O-32_SPME_fixed_clv  # COLLECTIVE
+regtest tests/Fist/regtest-2 H2O-32_SPME_fixed_cross_clv  # COLLECTIVE
+regtest tests/Fist/regtest-4 H2O-meta-combine  # COLLECTIVE
+regtest tests/Fist/regtest-4 H2O-restraint  # COLLECTIVE
+regtest tests/Fist/regtest-4 H2O-restraint_2  # COLLECTIVE
+regtest tests/Fist/regtest-4 H2O-restraint_2r  # COLLECTIVE
+regtest tests/Fist/regtest-4 H2O-restraint_3x3  # G3X3
+regtest tests/Fist/regtest-4 ethene-ck-restraint  # COLLECTIVE
+regtest tests/Fist/regtest-4 ethene-restraint  # COLLECTIVE
+regtest tests/Fist/regtest-4 ethene-restraint2  # COLLECTIVE
+regtest tests/Fist/regtest-4 nh3-restraint-fixd  # FIXED_ATOMS
+regtest tests/Fist/regtest-4 nh3-restraint4x6  # G4X6
+regtest tests/Fist/regtest-4 nh3_wat-restraint-fixd-3  # FIXED_ATOMS
+regtest tests/Fist/regtest-4 nh3_wat-restraint-fixd-4  # FIXED_ATOMS
+regtest tests/Fist/regtest-5 water_tip4p_fixed_atom  # G3X3
+regtest tests/Fist/regtest-6 NaCl_fe  # COLLECTIVE
+regtest tests/NEB/regtest-4 2gly_IT-NEB-CV-res  # COLLECTIVE
+regtest tests/NEB/regtest-4 2gly_IT-NEB-CV  # COLLECTIVE
+regtest tests/SE/regtest-3-2 N3-rp_colvar  # COLLECTIVE
+regtest tests/SE/regtest h2po4  # COLLECTIVE+FIXED_ATOMS
+own tests/Fist/restraint_virial_own g3x3_all_molecules_cubic  # G3X3 in every molecule
+own tests/Fist/restraint_virial_own g3x3_all_molecules_triclinic  # G3X3 in every molecule
+own tests/Fist/restraint_virial_own g4x6_two_molecules_cubic  # G4X6 between two molecules
+own tests/Fist/restraint_virial_own g4x6_two_molecules_triclinic  # G4X6 between two molecules
+own tests/Fist/restraint_virial_own distance_in_every_molecule_cubic  # distance O-H in every molecule
+own tests/Fist/restraint_virial_own distance_in_every_molecule_triclinic  # distance O-H in every molecule
+own tests/Fist/restraint_virial_own distance_two_molecules_cubic  # distance O-O of two molecules
+own tests/Fist/restraint_virial_own distance_two_molecules_triclinic  # distance O-O of two molecules
+own tests/Fist/restraint_virial_own distance_two_molecules_other_image_cubic  # distance O-O of two molecules given in different periodic images
+own tests/Fist/restraint_virial_own distance_two_molecules_other_image_triclinic  # distance O-O of two molecules given in different periodic images
+own tests/Fist/restraint_virial_own distance_centres_two_molecules_cubic  # distance between the centres of two molecules
+own tests/Fist/restraint_virial_own distance_centres_two_molecules_triclinic  # distance between the centres of two molecules
+own tests/Fist/restraint_virial_own distance_centres_two_molecules_other_image_cubic  # distance between the centres of two molecules given in different periodic images
+own tests/Fist/restraint_virial_own distance_centres_two_molecules_other_image_triclinic  # distance between the centres of two molecules given in different periodic images
+own tests/Fist/restraint_virial_own angle_three_molecules_cubic  # angle O-O-O of three molecules
+own tests/Fist/restraint_virial_own angle_three_molecules_triclinic  # angle O-O-O of three molecules
+own tests/Fist/restraint_virial_own angle_two_molecules_other_image_cubic  # angle H-O-O of two molecules given in different periodic images
+own tests/Fist/restraint_virial_own angle_two_molecules_other_image_triclinic  # angle H-O-O of two molecules given in different periodic images
+own tests/Fist/restraint_virial_own torsion_two_molecules_cubic  # torsion H-O-O-H of two molecules
+own tests/Fist/restraint_virial_own torsion_two_molecules_triclinic  # torsion H-O-O-H of two molecules
+own tests/Fist/restraint_virial_own torsion_two_molecules_other_image_cubic  # torsion H-O-O-H of two molecules given in different periodic images
+own tests/Fist/restraint_virial_own torsion_two_molecules_other_image_triclinic  # torsion H-O-O-H of two molecules given in different periodic images
+own tests/Fist/restraint_virial_own coordination_one_pair_cubic  # coordination number of one O with the two H of a neighbour
+own tests/Fist/restraint_virial_own coordination_one_pair_triclinic  # coordination number of one O with the two H of a neighbour
+own tests/Fist/restraint_virial_own coordination_one_oxygen_all_hydrogens_cubic  # coordination number of one O with all H (neighbours in other periodic images)
+own tests/Fist/restraint_virial_own coordination_one_oxygen_all_hydrogens_triclinic  # coordination number of one O with all H (neighbours in other periodic images)
+own tests/Fist/restraint_virial_own coordination_all_oxygens_all_hydrogens_cubic  # coordination number of all O with all H (neighbours in other periodic images)
+own tests/Fist/restraint_virial_own coordination_all_oxygens_all_hydrogens_triclinic  # coordination number of all O with all H (neighbours in other periodic images)
+own tests/Fist/restraint_virial_own difference_of_two_distances_cubic  # COMBINE_COLVAR, difference of the distances O-H and H-O (proton transfer)
+own tests/Fist/restraint_virial_own difference_of_two_distances_triclinic  # COMBINE_COLVAR, difference of the distances O-H and H-O (proton transfer)
+own tests/Fist/restraint_virial_own distance_two_molecules_one_atom_fixed_cubic  # distance O-O of two molecules, one of the two atoms is a fixed atom
+own tests/Fist/restraint_virial_own distance_two_molecules_one_atom_fixed_triclinic  # distance O-O of two molecules, one of the two atoms is a fixed atom
+own tests/Fist/restraint_virial_own g3x3_all_molecules_one_atom_fixed_cubic  # G3X3 in every molecule, one atom is a fixed atom
+own tests/Fist/restraint_virial_own g3x3_all_molecules_one_atom_fixed_triclinic  # G3X3 in every molecule, one atom is a fixed atom
+own tests/Fist/restraint_virial_own position_restraint_three_atoms_cubic  # FIXED_ATOMS with RESTRAINT (position restraint), three atoms
+own tests/Fist/restraint_virial_own position_restraint_three_atoms_triclinic  # FIXED_ATOMS with RESTRAINT (position restraint), three atoms
+own tests/Fist/restraint_virial_own xtb_g3x3_and_distance_cubic  # Quickstep GFN1-xTB: G3X3 in one molecule and distance O-O of two molecules
+own tests/Fist/regtest-4 nh3_g4x6_triclinic  # G4X6 in one NH3 molecule, triclinic cell
+own tests/Fist/restraint_virial_own xtb_distance_and_angle_cubic  # Quickstep GFN1-xTB: distance O-O of two molecules and angle O-O-O of three molecules
+own tests/Fist/regtest-5 qparm_all_atoms  # QPARM (Steinhardt order parameter, L = 6) of 108 argon atoms
+own tests/Fist/regtest-5 qparm_all_atoms_include_images  # QPARM of 108 argon atoms with INCLUDE_IMAGES (neighbours in all periodic images)

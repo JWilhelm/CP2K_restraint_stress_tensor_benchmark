@@ -1,0 +1,2 @@
+own tests/Fist/regtest-5 qparm_all_atoms  # QPARM (Steinhardt order parameter, L = 6) of 108 argon atoms
+own tests/Fist/regtest-5 qparm_all_atoms_include_images  # QPARM of 108 argon atoms with INCLUDE_IMAGES (neighbours in all periodic images)

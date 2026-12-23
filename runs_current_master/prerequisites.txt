@@ -1,0 +1,5 @@
+tests/Fist/regtest-12 H2O-fixd-rest.inp
+tests/Fist/regtest-12 H2O-restraint_1.inp
+tests/Fist/regtest-4 H2O-restraint_2.inp
+tests/Fist/regtest-4 nh3_wat-restraint-fixd-3.inp
+tests/NEB/regtest-4 2gly_IT-NEB-CV.inp

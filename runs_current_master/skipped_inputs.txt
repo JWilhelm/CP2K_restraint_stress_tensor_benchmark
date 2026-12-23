@@ -1,0 +1,4 @@
+tests/Fist/regtest-12/H2OFe-5_75-4.inp  no RESTRAINT section inside MOTION%CONSTRAINT (the word is in a comment or belongs to another section: RESP charges, MIXED)
+tests/Fist/regtest-4/nh3-restraint-fixd-2.inp  no RESTRAINT section inside MOTION%CONSTRAINT (the word is in a comment or belongs to another section: RESP charges, MIXED)
+tests/QS/regtest-properties/resp/CH3OH_nonperiodic.inp  no RESTRAINT section inside MOTION%CONSTRAINT (the word is in a comment or belongs to another section: RESP charges, MIXED)
+tests/QS/regtest-properties/resp/CH3OH_periodic.inp  no RESTRAINT section inside MOTION%CONSTRAINT (the word is in a comment or belongs to another section: RESP charges, MIXED)
